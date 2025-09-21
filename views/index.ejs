@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chota Whatsapp</title>
+  <link rel="stylesheet" href="/style.css"> <!-- ✅ Public CSS link -->
+</head>
+<body>
+  <h2 id="center"> All Chats</h2>
+
+  <form method="get" action="/chats/new">
+    <button class="new-chat"> Add New Chat</button>
+  </form>
+  
+
+  <% for (let chat of allchats) { %>
+    <div class="chat-box">
+      <div class="chat-from">
+        <b>From:</b> <%= chat.from %>
+      </div>
+
+      <div class="chat-to">
+        <b>To:</b> <%= chat.to %>
+      </div>
+
+      <div class="chat-message">
+        <b>Message:</b> <%= chat.message %> 
+        <form action="/chats/<%= chat._id %>/edit" method="get">
+          <Button>Edit</Button>
+        </form>
+
+        <form method="POST" action="/chats/<%= chat._id %>?_method=DELETE">
+  <button type="submit">Delete</button>
+</form>
+
+        <hr>
+        <p><%= chat.created.toString().split(" ")[4] %></p>
+        <p><%= chat.created.toString().split(" ").splice(0,4).join("-") %></p>
+      </div>
+    </div>
+  <% } %>
+</body>
+</html>

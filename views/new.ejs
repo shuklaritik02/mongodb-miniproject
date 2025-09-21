@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Chat</title>
+    <link rel="stylesheet" href="/new.css">
+</head>
+<body>
+   <div id="form-container">
+     <form id="chat-form" action="/chats" method="POST">
+       
+       <label for="from">From:</label>
+       <input type="text" id="from" name="from" class="input-field" required>
+
+       <label for="to">To:</label>
+       <input type="text" id="to" name="to" class="input-field" required>
+
+       <label for="message">Message:</label>
+       <textarea id="message" name="message" class="textarea-field" required></textarea>
+
+       <button type="submit" class="btn-submit">Send Chat</button>
+     </form>
+   </div>
+</body>
+</html>

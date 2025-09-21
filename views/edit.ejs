@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Message</title>
+  <link rel="stylesheet" href="/edit.css">
+</head>
+<body>
+  <div class="edit-message">
+    <h2>Edit your message</h2>
+    <p><b>From:</b> <%= chat.from %></p>
+    <p><b>To:</b> <%= chat.to %></p>
+    <hr>
+
+    <!-- ✅ form ke andar textarea aur button rakho -->
+    <form method="POST" action="/chats/<%= chat._id %>?_method=PUT">
+      <textarea 
+        name="edit" 
+        id="edit" 
+        cols="30" 
+        rows="5" 
+        required><%= chat.message %></textarea>
+      
+      <br>
+      <button type="submit">Update Chat</button>
+    </form>
+  </div>
+</body>
+</html>

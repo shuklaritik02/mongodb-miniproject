@@ -1,0 +1,78 @@
+/* Background aur font */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #ece5dd;  /* WhatsApp background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container */
+.edit-message {
+  background-color: #fff;
+  padding: 25px 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  width: 400px;
+  text-align: center;
+}
+
+/* Heading */
+.edit-message h2 {
+  margin-bottom: 15px;
+  color: #075e54; /* WhatsApp green */
+  font-size: 22px;
+}
+
+/* From/To text */
+.edit-message p {
+  margin: 8px 0;
+  font-size: 15px;
+  color: #333;
+}
+
+/* Textarea */
+textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  resize: none;
+  outline: none;
+  margin-top: 10px;
+  transition: border-color 0.3s ease;
+}
+
+textarea:focus {
+  border-color: #25d366;  /* green border focus */
+  box-shadow: 0 0 4px rgba(37, 211, 102, 0.6);
+}
+
+/* Update button */
+button {
+  margin-top: 15px;
+  background-color: #25d366;   /* WhatsApp green */
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+button:hover {
+  background-color: #20b858;
+  transform: scale(1.05);
+}
+
+button:active {
+  background-color: #128c7e;
+  transform: scale(0.97);
+}

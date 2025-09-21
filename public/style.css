@@ -1,0 +1,155 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #ece5dd;
+}
+
+.chat-box {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 10px auto;
+  width: 60%;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+#center {
+  text-align: center;         /* center horizontally */
+  font-size: 28px;            /* thoda bada font */
+  font-weight: bold;          /* mota text */
+  color: #075e54;             /* WhatsApp green shade */
+  margin: 20px 0;             /* upar niche gap */
+  text-transform: uppercase;  /* capital letters */
+  letter-spacing: 2px;        /* thoda spacing */
+  border-bottom: 2px solid #128c7e; /* underline style */
+  padding-bottom: 5px;        /* thoda gap underline se */
+}
+
+
+.chat-from {
+  font-weight: bold;
+  color: #075e54;
+}
+
+.chat-to {
+  font-weight: bold;
+  color: #128c7e;
+  margin-top: 5px;
+}
+
+.chat-message {
+  background-color: #dcf8c6;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #ece5dd;
+}
+
+.chat-box {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 10px auto;
+  width: 60%;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.chat-from {
+  font-weight: bold;
+  color: #075e54;
+}
+
+.chat-to {
+  font-weight: bold;
+  color: #128c7e;
+  margin-top: 5px;
+}
+
+.chat-message {
+  background-color: #dcf8c6;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+
+/* new chat */
+/* Center heading */
+#center {
+  text-align: center;
+  color: #075e54;
+  margin: 20px 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Center form */
+form {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* Stylish button */
+.new-chat {
+  background-color: #25d366;   /* WhatsApp green */
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 30px;   /* round button */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Hover effect */
+.new-chat:hover {
+  background-color: #20b858;  
+  transform: scale(1.05);     /* thoda zoom */
+}
+
+/* Active click effect */
+.new-chat:active {
+  background-color: #128c7e;
+  transform: scale(0.97);
+}
+ 
+
+/* Common style for edit & delete buttons */
+.chat-message form button {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Edit button style */
+.chat-message form button:first-of-type {
+  background-color: #34b7f1;  /* WhatsApp blue */
+  color: white;
+}
+
+.chat-message form button:first-of-type:hover {
+  background-color: #2196d4;
+  transform: scale(1.05);
+}
+
+/* Delete button style */
+.chat-message form button:last-of-type {
+  background-color: #ff4d4d;  /* red */
+  color: white;
+}
+
+.chat-message form button:last-of-type:hover {
+  background-color: #e60000;
+  transform: scale(1.05);
+}
